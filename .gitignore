@@ -1,0 +1,8 @@
+# Keep original and row-level data, generated output, and local metadata private.
+*.csv
+*.zip
+*.png
+!results.png
+.Rhistory
+.RData
+.Rproj.user/
